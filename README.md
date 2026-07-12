@@ -28,7 +28,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [GitHub Repository](https://github.com/Axmerko/fm-blog-preview-card)
-- Live Site URL: [Add live site URL here]
+- Live Site URL: [https://vercel.com/axmerko/fm-blog-preview-card-axmerko]
 
 ## My process
 

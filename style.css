@@ -13,9 +13,10 @@ body {
 }
 
 .card {
+
   background-color: #ffffff;
   max-width: 384px;
-  width: 100%;
+  width: calc(100% - 48px);
   border-radius: 20px;
   padding: 24px;
   border: 1px solid #121212;
@@ -36,17 +37,21 @@ img {
   justify-content: center;
   align-items: center;
   padding: 4px 12px;
+  
 }
 
 .learning p {
-  font-weight: bold;
+  font-weight: 800;
   margin: 0;
+
+
 }
 
 .author {
   display: flex;
   align-items: center;
   gap: 12px;
+  margin-top: 24px;
 }
 
 .author img {
@@ -58,5 +63,28 @@ img {
 
 .author p {
   margin: 0;
-  font-weight: bold;
+  font-weight: 800;
+}
+
+.languages{
+    color: #6b6b6b;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    margin: 0;
+}
+
+.text h2{
+    font-weight: 800;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.text > p{
+    font-weight: 500;
+    color: #121212;
+}
+
+.text h2:hover {
+  color: #f4d04e;
 }
